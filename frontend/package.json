@@ -10,7 +10,7 @@
     "@heroui/react": "^2.8.0-beta.7",
     "@microlink/react-json-view": "^1.26.2",
     "@monaco-editor/react": "^4.7.0-rc.0",
-    "@react-router/node": "^7.6.2",
+    "@react-router/node": "^7.9.4",
     "@react-router/serve": "^7.6.2",
     "@react-types/shared": "^3.29.1",
     "@reduxjs/toolkit": "^2.8.2",
